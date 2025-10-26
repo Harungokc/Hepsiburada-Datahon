@@ -1,0 +1,28 @@
+# Hepsiburada Datahon - Adres Sınıflandırma Projesi
+# Gerekli Python Kütüphaneleri
+
+# Temel Veri İşleme
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Derin Öğrenme Framework
+torch>=2.0.0
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+
+# Makine Öğrenmesi
+scikit-learn>=1.3.0
+lightgbm>=4.0.0
+
+# Benzerlik Araması
+faiss-cpu>=1.7.4
+
+# Yardımcı Kütüphaneler
+tqdm>=4.65.0
+
+# Veri Görselleştirme (Opsiyonel)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Not: GPU kullanımı için faiss-cpu yerine faiss-gpu kurulabilir
+# Not: CUDA desteği için torch'u uygun versiyonda kurmanız gerekir
